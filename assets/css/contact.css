@@ -1,0 +1,83 @@
+/* ============================================================
+   PEGASUS KML RCM — Contact Page Styles
+   ============================================================ */
+
+.bg-gradient-ct {
+  background: linear-gradient(180deg, #F8FAFC 0%, #EFF6FF 50%, #F0FDFA 100%);
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.ct-hero {
+  position: relative; min-height: 60vh; display: flex; align-items: center;
+  background: linear-gradient(165deg, #F8FAFC 0%, #F1F5F9 30%, #EFF6FF 60%, #F0FDFA 100%);
+  overflow: hidden; padding: 160px 0 var(--space-20);
+}
+.ct-hero-particles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+.ct-hero-particle { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: var(--color-secondary); opacity: 0.25; animation: particleFloat var(--dur) ease-in-out infinite; animation-delay: var(--del); }
+.ct-hero-particle.glow { width: 12px; height: 12px; box-shadow: 0 0 10px 3px rgba(11,158,154,0.2); opacity: 0.12; }
+.ct-hero-bg-glow-1 { position: absolute; top: -20%; left: -10%; width: min(600px, 80vw); height: min(600px, 80vw); background: radial-gradient(circle, rgba(11,158,154,0.08) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0; animation: glowPulse 8s ease-in-out infinite alternate; }
+.ct-hero-bg-glow-2 { position: absolute; bottom: -15%; right: -5%; width: min(500px, 70vw); height: min(500px, 70vw); background: radial-gradient(circle, rgba(37,99,235,0.06) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0; animation: glowPulse 10s ease-in-out infinite alternate-reverse; }
+.ct-hero-mesh { position: absolute; inset: 0; pointer-events: none; z-index: 0; background-image: linear-gradient(rgba(11,158,154,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(11,158,154,0.03) 1px, transparent 1px); background-size: 50px 50px; animation: meshShift 12s ease-in-out infinite alternate; }
+
+.ct-hero-breadcrumb { display: flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-6); font-size: var(--text-sm); color: var(--color-gray-400); position: relative; z-index: 1; }
+.ct-hero-breadcrumb a { color: var(--color-gray-500); transition: color var(--transition-fast); }
+.ct-hero-breadcrumb a:hover { color: var(--color-secondary); }
+.ct-hero-breadcrumb-sep { font-size: 0.5rem; color: var(--color-gray-300); }
+
+.ct-hero-content { position: relative; z-index: 1; max-width: 720px; }
+.ct-hero-headline { font-size: clamp(2.5rem,5vw,4rem); font-weight: var(--font-extrabold); line-height: 1.08; letter-spacing: -0.03em; color: var(--color-primary); margin-bottom: var(--space-5); }
+.ct-hero-headline-accent { background: linear-gradient(135deg, var(--color-primary) 40%, var(--color-secondary) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.ct-hero-sub { font-size: clamp(var(--text-lg),1.3vw,var(--text-xl)); line-height: 1.65; color: var(--color-gray-500); max-width: 600px; margin-bottom: var(--space-7); }
+.ct-hero-actions { display: flex; gap: var(--space-4); flex-wrap: wrap; }
+
+/* ============================================================
+   CONTACT INFO CARDS — Upgraded
+   ============================================================ */
+.ct-info-grid { display: flex; flex-direction: column; gap: var(--space-4); margin-top: var(--space-8); }
+.ct-info-card { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-5) var(--space-6); background: var(--color-white); border: 1px solid var(--color-gray-200); border-radius: var(--radius-2xl); transition: all var(--transition-base); }
+.ct-info-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-card-hover); border-color: transparent; }
+.ct-info-icon { width: 48px; height: 48px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: var(--text-lg); transition: all var(--transition-base); }
+.ct-info-card:hover .ct-info-icon { transform: scale(1.1); }
+.ct-info-text strong { display: block; font-size: var(--text-sm); font-weight: var(--font-semibold); color: var(--color-primary); }
+.ct-info-text span { font-size: var(--text-sm); color: var(--color-gray-500); }
+.ct-info-text a { color: var(--color-secondary); font-weight: var(--font-medium); }
+
+/* ============================================================
+   WHY CONTACT CARDS
+   ============================================================ */
+.ct-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); }
+.ct-why-card { background: var(--color-white); border: 1px solid var(--color-gray-200); border-radius: var(--radius-2xl); padding: var(--space-8) var(--space-6); transition: all var(--transition-base); position: relative; overflow: hidden; }
+.ct-why-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--color-primary), var(--color-secondary)); opacity: 0; transition: opacity var(--transition-base); }
+.ct-why-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover); border-color: transparent; }
+.ct-why-card:hover::before { opacity: 1; }
+.ct-why-icon { width: 48px; height: 48px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-5); font-size: var(--text-lg); transition: all var(--transition-base); }
+.ct-why-card:hover .ct-why-icon { transform: scale(1.1); }
+.ct-why-card h3 { font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-primary); margin-bottom: var(--space-3); }
+.ct-why-card p { font-size: var(--text-sm); color: var(--color-gray-500); line-height: 1.6; }
+@media (max-width: 1024px) { .ct-why-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .ct-why-grid { grid-template-columns: 1fr; } }
+
+/* ============================================================
+   WHAT HAPPENS NEXT — Process Steps
+   ============================================================ */
+.ct-process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); counter-reset: ct-step; }
+.ct-process-card { text-align: center; position: relative; padding: var(--space-8) var(--space-4); background: var(--color-white); border: 1px solid var(--color-gray-200); border-radius: var(--radius-2xl); transition: all var(--transition-base); }
+.ct-process-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover); border-color: transparent; }
+.ct-process-step { display: block; width: 40px; height: 40px; border-radius: var(--radius-full); background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-dark)); color: var(--color-white); font-size: var(--text-sm); font-weight: var(--font-bold); line-height: 40px; text-align: center; margin: 0 auto var(--space-4); }
+.ct-process-card h4 { font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-primary); margin-bottom: var(--space-2); }
+.ct-process-card p { font-size: var(--text-sm); color: var(--color-gray-500); line-height: 1.6; }
+@media (max-width: 1024px) { .ct-process-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .ct-process-grid { grid-template-columns: 1fr; } }
+
+/* ============================================================
+   CTA
+   ============================================================ */
+.ct-cta-section { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); }
+.ct-cta-glow-1 { position: absolute; top: -40%; right: -15%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(11,158,154,0.10) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+.ct-cta-glow-2 { position: absolute; bottom: -30%; left: -10%; width: 450px; height: 450px; background: radial-gradient(circle, rgba(37,99,235,0.07) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+.ct-cta-content { position: relative; z-index: 1; text-align: center; max-width: 700px; margin: 0 auto; }
+.ct-cta-content h2 { color: var(--color-white); }
+.ct-cta-content p { color: rgba(255,255,255,0.7); font-size: var(--text-lg); margin-top: var(--space-4); }
+.ct-cta-actions { display: flex; align-items: center; justify-content: center; gap: var(--space-4); margin-top: var(--space-8); flex-wrap: wrap; }

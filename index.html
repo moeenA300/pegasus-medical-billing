@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pegasus KML RCM — Enterprise Revenue Cycle Management for healthcare providers. Medical billing, coding, audit, and credentialing services.">
+  <title>Pegasus KML RCM — Medical Billing Solutions</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/pegLogo.png" type="image/png">
+  <link rel="shortcut icon" href="assets/images/pegLogo.png" type="image/png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/design-system.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo" aria-label="Pegasus KML RCM Home">
+        <img src="assets/images/pegLogo.png" alt="Pegasus KML RCM" class="navbar-logo-img">
+        <div class="navbar-logo-text">
+          <span>Pegasus KML RCM</span>
+          <span>Medical billing</span>
+        </div>
+      </a>
+
+      <nav class="navbar-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+
+        <div class="navbar-dropdown">
+          <button class="navbar-dropdown-trigger" aria-expanded="false">
+            Services
+            <svg class="dropdown-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="navbar-mega">
+            <div class="mega-grid">
+              <a href="medical-billing.html" class="mega-item">
+                <div class="mega-icon" style="background: rgba(11,158,154,0.1); color: var(--color-secondary);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                </div>
+                <div class="mega-text">
+                  <span class="mega-title">Medical Billing</span>
+                  <span class="mega-desc">Claims management with 99% clean claim rates</span>
+                </div>
+              </a>
+              <a href="medical-coding.html" class="mega-item">
+                <div class="mega-icon" style="background: rgba(37,99,235,0.1); color: var(--color-accent);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+                </div>
+                <div class="mega-text">
+                  <span class="mega-title">Medical Coding</span>
+                  <span class="mega-desc">AAPC-certified coding across 30+ specialties</span>
+                </div>
+              </a>
+              <a href="medical-audit.html" class="mega-item">
+                <div class="mega-icon" style="background: rgba(99,102,241,0.1); color: #6366F1;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </div>
+                <div class="mega-text">
+                  <span class="mega-title">Medical Audit</span>
+                  <span class="mega-desc">Compliance reviews and revenue integrity assessments</span>
+                </div>
+              </a>
+              <a href="revenue-cycle-management.html" class="mega-item">
+                <div class="mega-icon" style="background: rgba(245,158,11,0.1); color: #F59E0B;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <div class="mega-text">
+                  <span class="mega-title">Revenue Cycle Management</span>
+                  <span class="mega-desc">Full-cycle RCM from registration to reconciliation</span>
+                </div>
+              </a>
+              <a href="credentialing.html" class="mega-item">
+                <div class="mega-icon" style="background: rgba(5,150,105,0.1); color: var(--color-success);">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="mega-text">
+                  <span class="mega-title">Provider Credentialing</span>
+                  <span class="mega-desc">Payer enrollment with 100+ contract relationships</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="specialties.html">Specialties</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="contact.html" class="btn btn-primary navbar-cta-mobile">Get a Demo</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Get a Demo</a>
+      </div>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="navbar-overlay"></div>
+
+  <!-- ===== Mobile Navbar ===== -->
+  <div class="mobile-navbar">
+    <div class="mobile-navbar-bar">
+      <a href="index.html" class="mobile-navbar-logo" aria-label="Pegasus KML RCM Home">
+        <img src="assets/images/pegLogo.png" alt="Pegasus KML RCM">
+        <div class="mobile-navbar-logo-text">
+          <span>Pegasus KML RCM</span>
+          <span>Medical billing</span>
+        </div>
+      </a>
+      <button class="mobile-navbar-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <div class="mobile-menu-inner">
+        <nav class="mobile-menu-items">
+          <a href="index.html" class="mobile-menu-link">Home</a>
+          <div class="mobile-menu-dropdown">
+            <button class="mobile-menu-dropdown-header">
+              Services
+              <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="mobile-menu-sublinks">
+              <a href="medical-billing.html" class="mobile-menu-sublink">Medical Billing</a>
+              <a href="medical-coding.html" class="mobile-menu-sublink">Medical Coding</a>
+              <a href="medical-audit.html" class="mobile-menu-sublink">Medical Audit</a>
+              <a href="revenue-cycle-management.html" class="mobile-menu-sublink">Revenue Cycle Management</a>
+              <a href="credentialing.html" class="mobile-menu-sublink">Provider Credentialing</a>
+            </div>
+          </div>
+          <a href="specialties.html" class="mobile-menu-link">Specialties</a>
+          <a href="contact.html" class="mobile-menu-link">Contact Us</a>
+        </nav>
+        <div class="mobile-menu-cta">
+          <a href="contact.html" class="btn btn-primary">Get a Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-particles">
+      <div class="hero-particle-layer" style="z-index:1;">
+        <div class="hero-particle dot-xs dot-primary" style="top:5%;left:8%;--dur:7s;--del:0s;"></div>
+        <div class="hero-particle dot-sm dot-primary" style="top:12%;left:22%;--dur:9s;--del:0.6s;"></div>
+        <div class="hero-particle dot-xs dot-blue" style="top:28%;left:45%;--dur:8s;--del:1.2s;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:42%;left:12%;--dur:10s;--del:0.3s;"></div>
+        <div class="hero-particle dot-sm dot-primary" style="top:55%;left:62%;--dur:7.5s;--del:2s;"></div>
+        <div class="hero-particle dot-xs dot-blue" style="top:22%;left:72%;--dur:11s;--del:1s;"></div>
+        <div class="hero-particle dot-md dot-primary" style="top:68%;left:32%;--dur:8.5s;--del:3s;"></div>
+        <div class="hero-particle dot-xs dot-white" style="top:38%;left:2%;--dur:9.5s;--del:2.2s;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:4%;left:55%;--dur:7s;--del:2.8s;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:75%;left:75%;--dur:10s;--del:0.5s;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:50%;left:85%;--dur:8s;--del:1.8s;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:82%;left:12%;--dur:9s;--del:2.5s;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:10%;left:38%;--dur:11s;--del:0.1s;"></div>
+        <div class="hero-particle dot-sm dot-primary" style="top:60%;left:42%;--dur:7.5s;--del:3.2s;"></div>
+        <div class="hero-particle dot-xs dot-blue" style="top:32%;left:92%;--dur:10s;--del:1.1s;"></div>
+        <div class="hero-particle dot-md dot-primary" style="top:88%;left:55%;--dur:8s;--del:0.8s;"></div>
+        <div class="hero-particle dot-xs dot-white" style="top:18%;left:65%;--dur:9s;--del:2.1s;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:72%;left:88%;--dur:11s;--del:1.5s;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:45%;left:50%;--dur:7s;--del:3.5s;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:92%;left:22%;--dur:10s;--del:0.4s;"></div>
+        <div class="hero-particle dot-glow dot-primary" style="top:30%;left:30%;--dur:6s;--del:1.3s;"></div>
+        <div class="hero-particle dot-glow dot-blue" style="top:65%;left:70%;--dur:6.5s;--del:2.7s;"></div>
+      </div>
+      <div class="hero-particle-layer" style="z-index:2;">
+        <div class="hero-particle dot-xs dot-blue" style="top:2%;left:38%;--dur:12s;--del:0.3s;"></div>
+        <div class="hero-particle dot-sm dot-white" style="top:20%;left:10%;--dur:11s;--del:1.8s;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:40%;left:78%;--dur:10.5s;--del:2.7s;"></div>
+        <div class="hero-particle dot-md dot-blue" style="top:65%;left:48%;--dur:13s;--del:1.2s;"></div>
+        <div class="hero-particle dot-xs dot-white" style="top:12%;left:82%;--dur:9s;--del:3.2s;"></div>
+        <div class="hero-particle dot-sm dot-primary" style="top:52%;left:18%;--dur:12s;--del:0.7s;"></div>
+        <div class="hero-particle dot-xs dot-blue" style="top:76%;left:68%;--dur:11s;--del:2.4s;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:30%;left:30%;--dur:10s;--del:3.8s;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:85%;left:42%;--dur:9s;--del:0.9s;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:48%;left:95%;--dur:13s;--del:1.6s;"></div>
+        <div class="hero-particle dot-glow dot-white" style="top:50%;left:20%;--dur:7s;--del:2.2s;"></div>
+        <div class="hero-particle dot-glow dot-primary" style="top:20%;left:70%;--dur:6s;--del:0.8s;"></div>
+      </div>
+      <div class="hero-particle-layer" style="z-index:3;">
+        <div class="hero-particle dot-sm dot-primary" style="top:35%;left:35%;--dur:15s;--del:0.6s;opacity:0.25;"></div>
+        <div class="hero-particle dot-xs dot-blue" style="top:55%;left:6%;--dur:14s;--del:2.1s;opacity:0.2;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:8%;left:68%;--dur:16s;--del:3.8s;opacity:0.18;"></div>
+        <div class="hero-particle dot-xs dot-primary" style="top:78%;left:20%;--dur:13s;--del:1.6s;opacity:0.25;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:45%;left:52%;--dur:15s;--del:0.9s;opacity:0.2;"></div>
+        <div class="hero-particle dot-md dot-primary" style="top:18%;left:48%;--dur:14s;--del:3.1s;opacity:0.18;"></div>
+        <div class="hero-particle dot-xs dot-white" style="top:68%;left:80%;--dur:17s;--del:1.3s;opacity:0.22;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:88%;left:35%;--dur:13s;--del:2.6s;opacity:0.2;"></div>
+        <div class="hero-particle dot-glow dot-blue" style="top:70%;left:15%;--dur:8s;--del:1.9s;opacity:0.15;"></div>
+      </div>
+      <div class="hero-particle-layer" style="z-index:4;">
+        <div class="hero-particle dot-xs dot-blue" style="top:8%;left:28%;--dur:18s;--del:0.2s;opacity:0.12;"></div>
+        <div class="hero-particle dot-sm dot-white" style="top:42%;left:65%;--dur:17s;--del:1.5s;opacity:0.1;"></div>
+        <div class="hero-particle dot-md dot-primary" style="top:72%;left:40%;--dur:19s;--del:2.8s;opacity:0.1;"></div>
+        <div class="hero-particle dot-xs dot-white" style="top:25%;left:85%;--dur:16s;--del:3.5s;opacity:0.12;"></div>
+        <div class="hero-particle dot-sm dot-blue" style="top:90%;left:58%;--dur:18s;--del:1.1s;opacity:0.08;"></div>
+        <div class="hero-particle dot-md dot-white" style="top:15%;left:15%;--dur:20s;--del:2.4s;opacity:0.1;"></div>
+        <div class="hero-particle dot-glow dot-primary" style="top:40%;left:80%;--dur:9s;--del:0.5s;opacity:0.1;"></div>
+      </div>
+    </div>
+    <div class="hero-network">
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-line"></div>
+      <div class="hero-network-node"></div>
+      <div class="hero-network-node"></div>
+      <div class="hero-network-node"></div>
+      <div class="hero-network-node"></div>
+      <div class="hero-network-node"></div>
+      <div class="hero-network-node" style="top:42%;left:48%;animation-delay:0.6s;"></div>
+      <div class="hero-network-node" style="top:28%;left:82%;animation-delay:1.8s;"></div>
+      <div class="hero-network-node" style="top:15%;left:35%;animation-delay:0.4s;"></div>
+      <div class="hero-network-node" style="top:72%;left:58%;animation-delay:2.1s;"></div>
+      <div class="hero-network-node" style="top:60%;left:20%;animation-delay:1.1s;"></div>
+      <div class="hero-network-node" style="top:35%;left:68%;animation-delay:2.8s;"></div>
+    </div>
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+    <div class="hero-streak hero-streak-1"></div>
+    <div class="hero-streak hero-streak-2"></div>
+    <div class="hero-streak hero-streak-3"></div>
+    <div class="hero-mesh"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-bg-glow-1"></div>
+    <div class="hero-bg-glow-2"></div>
+    <div class="container">
+      <div class="hero-layout">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Trusted by 200+ Healthcare Providers
+            <span class="hero-badge-arrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </span>
+          </div>
+
+          <h1 class="hero-headline">
+            Enterprise-Grade<br>
+            <span class="hero-headline-accent">Revenue Cycle</span><br>
+            Management
+          </h1>
+
+          <p class="hero-sub">
+            Maximize reimbursements, reduce denials, and streamline operations
+            with RCM trusted by 200+ healthcare organizations nationwide.
+          </p>
+
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">Schedule a Consultation</a>
+            <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="hero-trust-item">
+              <span class="hero-trust-stat">99%</span>
+              <span class="hero-trust-label">Clean Claims Rate</span>
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <span class="hero-trust-stat">35%</span>
+              <span class="hero-trust-label">Revenue Uplift</span>
+            </div>
+            <div class="hero-trust-divider"></div>
+            <div class="hero-trust-item">
+              <span class="hero-trust-stat">48hr</span>
+              <span class="hero-trust-label">Claims Turnaround</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-image-wrapper">
+            <div class="hero-image-glow"></div>
+            <img src="assets/images/PegHeroFinal.png" alt="Pegasus KML RCM — Healthcare revenue cycle operations" class="hero-image" loading="eager">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST INDICATORS
+       ============================================================ -->
+  <section class="trust-bar" aria-label="Trust indicators">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="trust-text">
+            <span>HIPAA Compliant</span>
+            <span>Enterprise security</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon blue">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="trust-text">
+            <span>Vast provider network</span>
+            <span>Widely preferred</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon indigo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="trust-text">
+            <span>Dedication & Delivery</span>
+            <span>Unmatched Commitment</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+          </div>
+          <div class="trust-text">
+            <span>99% Uptime</span>
+            <span>Platform reliability</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon emerald">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="trust-text">
+            <span>98% Collection Rate</span>
+            <span>Max revenue capture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT PEGASUS
+       ============================================================ -->
+  <section class="section bg-gradient-about" id="about" aria-label="About Pegasus">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-visual">
+          <div class="about-visual-bg">
+            <div class="about-viz-grid"></div>
+            <!-- Abstract medical tech elements -->
+            <div class="about-viz-ring"></div>
+            <div class="about-viz-ring" style="width:180px;height:180px;animation-delay:1s;"></div>
+            <div class="about-viz-ring" style="width:120px;height:120px;animation-delay:2s;"></div>
+            <!-- Icon cluster -->
+            <div class="about-viz-icon" style="top:20%;left:20%;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="about-viz-icon" style="top:55%;right:18%;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+            </div>
+            <div class="about-viz-icon" style="bottom:25%;left:30%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+          </div>
+          <div class="about-visual-content">
+            <span>Est. 2026 — Austin, TX</span>
+            <strong>Where Expertise<br>Meets Innovation</strong>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-heading">Redefining Healthcare<br>Revenue Management</h2>
+          <p class="body-large" style="margin-top: var(--space-4);">
+            Founded in 2010 by a team of healthcare revenue cycle veterans, Pegasus KML RCM set out to prove that medical billing could be done differently — with transparency, technology, and a genuine partnership approach that puts providers first.
+          </p>
+          <p class="body-base" style="margin-top: var(--space-4);">
+            Today, we serve over 500 healthcare providers nationwide, our platform is built to handle high-volume processing and complex claim workloads with enterprise-grade reliability. Our team of 100+ certified coders, billing specialists, and revenue analysts works tirelessly to ensure every claim is accurate, every denial is challenged, and every dollar is collected.
+          </p>
+          <div class="about-diff">
+            <div class="about-diff-item">
+              <strong>Mission:</strong> Empower healthcare providers to focus on patient care while we optimize their financial performance.
+            </div>
+            <div class="about-diff-item">
+              <strong>Vission:</strong> To redefine healthcare revenue cycle management by combining advanced technology, certified expertise, and data-driven strategies that help providers achieve sustainable growth and operational excellence.
+            </div>
+            <div class="about-diff-item">
+              <strong>Approach:</strong> AI-powered intelligence combined with human expertise — technology enhances, never replaces our certified professionals.
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="about-stat">
+              <h4>15+</h4>
+              <p>Years of Excellence</p>
+            </div>
+            <div class="about-stat">
+              <h4>200+</h4>
+              <p>Providers Served</p>
+            </div>
+            <div class="about-stat">
+              <h4>99.9%</h4>
+              <p>Processing Accuracy</p>
+            </div>
+              
+            <div class="about-stat">
+              <h4>100+</h4>
+              <p>Team Members</p>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-primary" style="margin-top: var(--space-8);">Schedule a Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY CHOOSE PEGASUS
+       ============================================================ -->
+  <section class="section" id="why-pegasus" aria-label="Why choose Pegasus">
+    <div class="container">
+      <div class="section-header-left" style="max-width: var(--container-narrow); margin: 0 auto var(--space-16); text-align: center;">
+        <span class="section-tag">Why Pegasus</span>
+        <h2 class="section-heading">Built for Healthcare<br>Revenue Excellence</h2>
+        <p style="max-width: 640px; margin: var(--space-4) auto 0;">We combine deep medical expertise with advanced technology to deliver measurable results for your practice.</p>
+      </div>
+
+      <div class="why-grid">
+        <!-- Featured Card -->
+        <div class="why-featured reveal">
+          <div class="why-featured-tag">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Measurable Outcomes
+          </div>
+          <h3>Rules-Driven Precision<br>That Drives Revenue</h3>
+          <p>Our proprietary validation engine analyzes complex claims data to capture denials before they happen, optimize coding instantly, and maximize reimbursements — delivering an average 35% revenue uplift for our clients.</p>
+          <a href="contact.html" class="btn btn-secondary">See What's Possible</a>
+          <div class="why-featured-stats">
+            <div class="why-featured-stat">
+              <h4>99%</h4>
+              <p>Clean Claim Rate</p>
+            </div>
+            <div class="why-featured-stat">
+              <h4>35%</h4>
+              <p>Revenue Uplift</p>
+            </div>
+            <div class="why-featured-stat">
+              <h4>48hr</h4>
+              <p>Claims Turnaround</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Supporting Cards -->
+        <div class="why-supporting">
+          <div class="why-support-card reveal-stagger">
+            <div class="why-support-icon" style="background: rgba(11,158,154,0.1); color: var(--color-secondary);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="why-support-text">
+              <h4>Certified Coding Experts</h4>
+              <p>AAPC-certified coders with deep specialty knowledge across 30+ medical fields, delivering 99% coding accuracy.</p>
+            </div>
+          </div>
+
+          <div class="why-support-card reveal-stagger">
+            <div class="why-support-icon" style="background: rgba(37,99,235,0.1); color: var(--color-accent);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="why-support-text">
+              <h4>HIPAA-Compliant & Secure</h4>
+              <p>SOC 2 Type II certified with enterprise-grade encryption, strict access controls, and regular security audits.</p>
+            </div>
+          </div>
+
+          <div class="why-support-card reveal-stagger">
+            <div class="why-support-icon" style="background: rgba(99,102,241,0.1); color: #6366F1;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+            </div>
+            <div class="why-support-text">
+              <h4>Real-Time Analytics Dashboard</h4>
+              <p>Comprehensive KPIs, denial trends, payer analytics, and revenue forecasting to drive data-informed decisions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES OVERVIEW
+       ============================================================ -->
+  <section class="section bg-gradient-services" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-heading">Comprehensive Revenue<br>Cycle Solutions</h2>
+        <p>End-to-end revenue cycle management services designed to optimize every stage of your financial workflow.</p>
+      </div>
+
+      <!-- Service 1: Text left / Visual right -->
+      <div class="service-alt reveal-stagger">
+        <div class="service-alt-content">
+          <div class="section-tag" style="justify-content: flex-start;">01</div>
+          <h3>Medical Billing</h3>
+          <p>End-to-end claims management, payment posting, denial resolution, and patient billing with 99% clean claim rates and 48-hour turnaround.</p>
+          <div class="service-alt-features">
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Electronic claims with real-time clearinghouse validation
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Automated payment posting with ERA/EOB reconciliation
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Advanced denial prevention and appeal management
+            </div>
+          </div>
+          <a href="medical-billing.html" class="btn btn-primary">Learn More</a>
+        </div>
+        <div class="service-alt-visual" style="background: var(--color-gray-100); overflow: hidden;">
+          <img src="assets/images/hero-medbil.jpeg" alt="Medical Billing" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Service 2: Visual left / Text right -->
+      <div class="service-alt reveal-stagger">
+        <div class="service-alt-visual" style="background: var(--color-gray-100); overflow: hidden;">
+          <img src="assets/images/hero-medcode.jpeg" alt="Medical Coding" loading="lazy">
+        </div>
+        <div class="service-alt-content">
+          <div class="section-tag" style="justify-content: flex-start;">02</div>
+          <h3>Medical Coding</h3>
+          <p>Expert CPT, ICD-10, and HCPCS coding by AAPC-certified professionals across 30+ medical specialties with rigorous dual-review QA processes.</p>
+          <div class="service-alt-features">
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Specialty-specific certified coders with deep domain expertise
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Rules-driven code validation and compliance checking
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              99% coding accuracy with continuous education programs
+            </div>
+          </div>
+          <a href="medical-coding.html" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Service 3: Text left / Visual right -->
+      <div class="service-alt reveal-stagger">
+        <div class="service-alt-content">
+          <div class="section-tag" style="justify-content: flex-start;">03</div>
+          <h3>Revenue Cycle Management</h3>
+          <p>Full-cycle RCM outsourcing from patient registration through final payment reconciliation with real-time analytics and dedicated account management.</p>
+          <div class="service-alt-features">
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Patient access, eligibility, and authorization management
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Comprehensive denial management and appeals process
+            </div>
+            <div class="service-alt-feature">
+              <div class="service-alt-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              Custom analytics dashboards with real-time KPI tracking
+            </div>
+          </div>
+          <a href="revenue-cycle-management.html" class="btn btn-primary">Learn More</a>
+        </div>
+        <div class="service-alt-visual" style="background: var(--color-gray-100); overflow: hidden;">
+          <img src="assets/images/hero-rcm.jpeg" alt="Revenue Cycle Management" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Remaining services in compact grid -->
+      <div class="grid-3" style="margin-top: var(--space-16);">
+        <a href="medical-audit.html" class="service-card">
+          <div class="service-icon" style="background: rgba(99, 102, 241, 0.1); color: #6366F1;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>Medical Audit</h3>
+          <p>Comprehensive coding audits, compliance reviews, and revenue integrity assessments to mitigate risk.</p>
+        </a>
+        <a href="credentialing.html" class="service-card">
+          <div class="service-icon" style="background: rgba(5, 150, 105, 0.1); color: var(--color-success);">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Provider Credentialing</h3>
+          <p>Complete payer enrollment and re-credentialing services with 100+ payer contract relationships.</p>
+        </a>
+        <a href="specialties.html" class="service-card">
+          <div class="service-icon" style="background: rgba(168, 85, 247, 0.1); color: #A855F7;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Specialty Solutions</h3>
+          <p>Tailored RCM solutions for 30+ medical specialties with dedicated domain experts.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       REVENUE CYCLE PROCESS
+       ============================================================ -->
+  <section class="section" aria-label="Revenue cycle process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Process</span>
+        <h2 class="section-heading">The Revenue Cycle<br>Lifecycle</h2>
+        <p>A seamless, end-to-end process designed to maximize every revenue opportunity in your practice.</p>
+      </div>
+
+      <div class="process-flow">
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <h4>Assessment</h4>
+          <p>Practice analysis, payer contracting, and revenue gap identification.</p>
+        </div>
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h4>Credentialing</h4>
+          <p>Payer enrollment, CAQH management, and provider setup.</p>
+        </div>
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg>
+          <h4>Medical Coding</h4>
+          <p>Precision CPT/ICD-10 coding with system-backed validation.</p>
+        </div>
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <h4>Claim Submission</h4>
+          <p>Electronic submission with 48-hour turnaround and real-time tracking.</p>
+        </div>
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <h4>Follow-Up</h4>
+          <p>Denial management, appeal submission, and proactive resolution.</p>
+        </div>
+        <div class="process-flow-item reveal-sequential">
+          <svg class="process-flow-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <h4>Payment Collection</h4>
+          <p>ERA/EOB posting, reconciliation, and patient billing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NATIONWIDE COVERAGE + PRICING
+       ============================================================ -->
+  <section class="section bg-gradient-healthcare" id="pricing" aria-label="Nationwide coverage and pricing">
+    <div class="container">
+      <div class="npc-layout">
+        <!-- ===== LEFT: Nationwide Coverage ===== -->
+        <div class="npc-left">
+          <div class="section-header-left" style="margin-bottom: var(--space-6);">
+            <span class="section-tag">Nationwide Coverage</span>
+            <h2 class="section-heading">Nationwide<br>Availability</h2>
+          </div>
+          <p class="body-base" style="max-width: 480px;">
+            As a top medical billing services company in the USA, Pegasus Medical Billing helps US providers succeed financially. Our American workforce has the payer knowledge to maximize billing claims reimbursement in all 50 states.
+          </p>
+
+          <div class="npc-locations">
+            <div class="npc-location-tag">Chicago</div>
+            <div class="npc-location-tag">Los Angeles</div>
+            <div class="npc-location-tag">Alabama</div>
+            <div class="npc-location-tag">California</div>
+            <div class="npc-location-tag">Indiana</div>
+            <div class="npc-location-tag">New York</div>
+          </div>
+
+          <!-- <p class="npc-choose-location">Choose your location</p> -->
+
+          <div class="npc-map-card">
+            <img src="assets/images/nationwide.png" alt="Map of the United States" class="npc-map-image" width="600" height="400" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ===== RIGHT: Affordable Pricing + Comparison ===== -->
+        <div class="npc-right">
+          <div class="section-header-left" style="margin-bottom: var(--space-6);">
+            <span class="section-tag">Affordable Pricing</span>
+            <h2 class="section-heading">Affordable<br>Pricing</h2>
+          </div>
+          <p class="body-base">
+            Save over in-house billing with our affordable 2.49% collections rate, pay-for-paid model, free EMR software, scalability, and free denied claims appeals. Outsource to us for billing optimization with complimentary perks like:
+          </p>
+
+          <div class="npc-perks">
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Billing Software
+            </div>
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Denial Management
+            </div>
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Accounts Management
+            </div>
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Electronic Statements
+            </div>
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Clearinghouse Services
+            </div>
+            <div class="npc-perk">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              1:1 Technical Support
+            </div>
+          </div>
+
+          <!-- Comparison Cards Row -->
+          <div class="npc-compare-row">
+            <!-- Card A: In-House -->
+            <div class="npc-card npc-card-a reveal-stagger">
+              <div class="npc-card-label npc-label-red">In-House</div>
+              <h3 class="npc-card-title">In-House Billing Costs</h3>
+              <p class="npc-card-sub">*calculations based on a medium-scale practice with $100,000 collections</p>
+              <div class="npc-card-rows">
+                <div class="npc-row">
+                  <span>Annual Salary</span>
+                  <strong>$54,480</strong>
+                </div>
+                <div class="npc-row">
+                  <span>Overheads</span>
+                  <strong>$15,000</strong>
+                </div>
+              </div>
+              <div class="npc-card-total npc-total-red">
+                <span>Total</span>
+                <strong>$69,480</strong>
+              </div>
+            </div>
+
+            <!-- Card B: Pegasus -->
+            <div class="npc-card npc-card-b reveal-stagger">
+              <div class="npc-card-label npc-label-green">Pegasus Medical Billing</div>
+              <h3 class="npc-card-title">Pegasus Full Service<br>Medical Billing Costs</h3>
+              <p class="npc-card-sub">*calculations based on a medium-scale practice with $100,000 collections</p>
+              <div class="npc-card-rows">
+                <div class="npc-row">
+                  <span>Billing Service Rates</span>
+                  <strong>as low as 2.99%</strong>
+                </div>
+                <div class="npc-row">
+                  <span>&nbsp;</span>
+                  <strong>of the collections</strong>
+                </div>
+              </div>
+              <div class="npc-card-total npc-total-green">
+                <span>Total</span>
+                <strong>$35,998</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Savings Card -->
+          <div class="npc-savings reveal-scale" id="savingsCard">
+            <div class="npc-savings-glow"></div>
+            <div class="npc-savings-content">
+              <span class="npc-savings-label">Annual Savings with Pegasus Medical Billing</span>
+              <span class="npc-savings-number" id="savingsNumber">$33,482</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PERFORMANCE METRICS
+       ============================================================ -->
+  <section class="section-lg bg-primary metrics-section" aria-label="Performance metrics">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="color: rgba(255,255,255,0.6);">By the Numbers</span>
+        <h2 class="section-heading text-white">Proven Results That<br>Speak for Themselves</h2>
+        <p style="color: rgba(255,255,255,0.6);">Our track record of measurable outcomes demonstrates our commitment to delivering exceptional value.</p>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card reveal-stagger">
+          <div class="metric-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+          </div>
+          <div class="metric-number"><span class="counter" data-target="99" data-suffix="%">0</span></div>
+          <div class="metric-label">Clean Claims Rate</div>
+        </div>
+        <div class="metric-card reveal-stagger">
+          <div class="metric-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="metric-number"><span class="counter" data-target="35" data-suffix="%">0</span></div>
+          <div class="metric-label">Average Revenue Uplift</div>
+        </div>
+        <div class="metric-card reveal-stagger">
+          <div class="metric-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          </div>
+          <div class="metric-number"><span class="counter" data-target="200" data-suffix="+">0</span></div>
+          <div class="metric-label">Healthcare Providers</div>
+        </div>
+        <div class="metric-card reveal-stagger">
+          <div class="metric-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="metric-number"><span class="counter" data-target="48" data-suffix="hr">0</span></div>
+          <div class="metric-label">Claims Turnaround</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MEDICAL SPECIALTIES — Interactive Showcase
+       ============================================================ -->
+  <section class="section bg-gradient-specialties" id="specialties" aria-label="Medical specialties served">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Specialties</span>
+        <h2 class="section-heading">Specialized Expertise Across<br>30+ Medical Fields</h2>
+        <p>Deep domain knowledge in every specialty we serve, ensuring accurate coding and optimal reimbursement.</p>
+      </div>
+
+      <div class="specialties-showcase">
+        <!-- Content Panel (Desktop) -->
+        <div class="spec-content-panel" id="specContentPanel">
+          <div class="spec-content-icon" id="specIcon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 id="specTitle">Cardiology</h3>
+          <p id="specDesc">Interventional, diagnostic, and electrophysiology coding with dedicated cardiology-certified coders who understand the nuances of cardiac procedures, from echocardiograms to complex bypass surgeries.</p>
+          <div class="spec-benefits" id="specBenefits">
+            <div class="spec-benefit">
+              <div class="spec-benefit-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Cardiology-certified coding specialists</span>
+            </div>
+            <div class="spec-benefit">
+              <div class="spec-benefit-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>99% coding accuracy rate</span>
+            </div>
+            <div class="spec-benefit">
+              <div class="spec-benefit-check">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>48-hour claims turnaround</span>
+            </div>
+          </div>
+          <a href="specialties.html" class="btn btn-primary btn-sm" style="align-self: flex-start;">View All Specialties</a>
+        </div>
+
+        <!-- Selector Cards (Desktop) / Accordion (Mobile) -->
+        <div class="spec-selectors" id="specSelectors">
+          <button class="spec-selector active" data-spec="0">
+            <div class="spec-select-icon" style="background: rgba(11,158,154,0.1); color: var(--color-secondary);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Cardiology</span>
+              <span class="spec-select-desc">Interventional, diagnostic, electrophysiology</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+
+          <button class="spec-selector" data-spec="1">
+            <div class="spec-select-icon" style="background: rgba(37,99,235,0.1); color: var(--color-accent);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="5" r="2.5"/><circle cx="17" cy="5" r="2.5"/><circle cx="7" cy="19" r="2.5"/><circle cx="17" cy="19" r="2.5"/><rect x="7" y="5" width="10" height="14" rx="3"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Orthopedics</span>
+              <span class="spec-select-desc">Sports medicine, joint replacement, spine</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+
+          <button class="spec-selector" data-spec="2">
+            <div class="spec-select-icon" style="background: rgba(99,102,241,0.1); color: #6366F1;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Radiology</span>
+              <span class="spec-select-desc">Diagnostic imaging, interventional, nuclear</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+
+          <button class="spec-selector" data-spec="3">
+            <div class="spec-select-icon" style="background: rgba(245,158,11,0.1); color: #F59E0B;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 2.5-4 2.5-6A7.5 7.5 0 0 0 9 9c0 2 1 4.5 2.5 6"/><path d="M12 22v-6"/><path d="M6 22h12"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Primary Care</span>
+              <span class="spec-select-desc">Family medicine, internal medicine, pediatrics</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+
+          <button class="spec-selector" data-spec="4">
+            <div class="spec-select-icon" style="background: rgba(5,150,105,0.1); color: var(--color-success);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v20"/><path d="M18 2v20"/><path d="M6 12h12"/><path d="M6 6h12"/><path d="M6 18h12"/><path d="M2 6h20"/><path d="M2 18h20"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Gastroenterology</span>
+              <span class="spec-select-desc">Endoscopy, colonoscopy, hepatology</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+
+          <button class="spec-selector" data-spec="5">
+            <div class="spec-select-icon" style="background: rgba(168,85,247,0.1); color: #A855F7;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a4 4 0 0 1 3.5 2"/><path d="M12 4a4 4 0 0 0-3.5 2"/><path d="M8.5 10a3.5 3.5 0 0 1 7 0"/><path d="M8.5 14a3.5 3.5 0 0 1 7 0"/><path d="M10 20h4"/><path d="M12 14v6"/></svg>
+            </div>
+            <div class="spec-select-text">
+              <span class="spec-select-name">Neurology</span>
+              <span class="spec-select-desc">Stroke, epilepsy, movement disorders</span>
+            </div>
+            <div class="spec-select-arrow">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-10);">
+        <a href="specialties.html" class="btn btn-outline">View All 30+ Specialties</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       DEDICATED SUPPORT
+       ============================================================ -->
+  <section class="support-section" aria-label="Dedicated support">
+    <div class="support-particles">
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+      <div class="support-particle"></div>
+    </div>
+    <div class="support-glow support-glow-1"></div>
+    <div class="support-glow support-glow-2"></div>
+    <div class="support-glow support-glow-3"></div>
+    <div class="support-grid-overlay"></div>
+    <div class="container">
+      <div class="support-content">
+        <div class="support-header">
+          <span class="support-tag">Always Here</span>
+          <h2>US-Based Dedicated<br>Support</h2>
+          <p class="support-sub">Work directly with experienced billing specialists, coding experts, and revenue cycle professionals who remain available throughout your engagement.</p>
+          <p class="support-body">We believe in responsiveness, transparency, and long-term partnerships. Every client receives a dedicated account manager and a team that knows your practice inside and out.</p>
+        </div>
+
+        <div class="support-grid">
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            </div>
+            <h3>Dedicated Account Manager</h3>
+            <p>Your single point of contact who knows your practice, your metrics, and your goals — no runaround, no call centers.</p>
+          </div>
+
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Everything Under One Roof</h3>
+            <p>Billing, coding, credentialing, audit, and analytics — a unified team managing your entire revenue cycle end-to-end.</p>
+          </div>
+
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 11-6.5-8.7"/></svg>
+            </div>
+            <h3>Audit & Compliance Support</h3>
+            <p>Proactive compliance monitoring, internal audits, and payer audit defense to keep your practice protected.</p>
+          </div>
+
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Weekly Performance Reporting</h3>
+            <p>Comprehensive weekly reports on claims, denials, collections, and KPIs — full transparency into your revenue health.</p>
+          </div>
+
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Tailored Revenue Cycle Strategy</h3>
+            <p>Custom revenue cycle strategies designed around your specialty, practice size, payer mix, and growth objectives.</p>
+          </div>
+
+          <div class="support-card reveal-stagger">
+            <div class="support-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Fast Claims Resolution</h3>
+            <p>48-hour claims turnaround with active denial management and aggressive appeal processes to maximize every claim.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       REDEFINING HEALTHCARE REVENUE MANAGEMENT
+       ============================================================ -->
+  <section class="section" aria-label="Redefining healthcare revenue management">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Commitment</span>
+        <h2 class="section-heading">Redefining Healthcare<br>Revenue Management</h2>
+        <p>AI-powered intelligence combined with human expertise — technology enhances, never replaces our certified professionals who work tirelessly to ensure every claim is accurate, every denial is challenged, and every dollar is collected.</p>
+      </div>
+      <div class="text-center" style="margin-top: var(--space-6);">
+        <a href="contact.html" class="btn btn-primary btn-lg">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+       ============================================================ -->
+  <section class="section bg-gradient-faq" id="faq" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-heading">Frequently Asked<br>Questions</h2>
+        <p>Common questions about our revenue cycle management services and how we partner with your practice.</p>
+      </div>
+
+      <div class="faq-wrapper">
+        <div class="faq-item-modern collapsed">
+          <button class="faq-toggle" aria-expanded="false">
+            <span>What makes Pegasus KML RCM different from other billing companies?</span>
+            <span class="faq-icon-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              Pegasus combines deep clinical expertise with proprietary AI-powered technology to deliver superior results. Our certified coders, real-time analytics, and dedicated account management model ensure we're not just a vendor — we're a true extension of your practice.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item-modern collapsed">
+          <button class="faq-toggle" aria-expanded="false">
+            <span>How quickly can we transition to your services?</span>
+            <span class="faq-icon-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              Typical onboarding takes 30-45 days, including data migration, system integration, and staff training. Our dedicated implementation team manages the entire process with minimal disruption to your daily operations.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item-modern collapsed">
+          <button class="faq-toggle" aria-expanded="false">
+            <span>What metrics do you use to measure success?</span>
+            <span class="faq-icon-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              We track clean claim rates, days in A/R, denial rates, collection percentages, net collection rate, and revenue per encounter. Every client receives a customized dashboard with real-time access to their KPIs.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item-modern collapsed">
+          <button class="faq-toggle" aria-expanded="false">
+            <span>Is your platform HIPAA compliant and secure?</span>
+            <span class="faq-icon-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              Yes. We maintain SOC 2 Type II certification with enterprise-grade encryption, regular security audits, and strict access controls. All data is transmitted securely and stored in HIPAA-compliant environments.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item-modern collapsed">
+          <button class="faq-toggle" aria-expanded="false">
+            <span>How does your pricing structure work?</span>
+            <span class="faq-icon-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel-inner">
+              We offer flexible pricing models including percentage-based, per-claim, and flat-fee structures. Every engagement begins with a comprehensive practice assessment and ROI analysis to determine the optimal pricing model.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT CTA — Strong Booking Focus
+       ============================================================ -->
+  <section class="section-xl cta-section" aria-label="Book a consultation">
+    <div class="container">
+      <div class="cta-content">
+        <span class="section-tag" style="color: rgba(255,255,255,0.5); justify-content: center;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Free Consultation
+        </span>
+        <h2 class="section-heading text-white">Ready to Transform Your<br>Revenue Cycle?</h2>
+        <p>Schedule a free practice assessment and discover how Pegasus KML RCM can help you achieve 35% higher revenue, reduce denials by 60%, and streamline your entire revenue cycle.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-secondary btn-lg">Book Your Free Assessment</a>
+          <a href="tel:+15551234567" class="btn btn-outline-light btn-lg">Call +1 5126783332</a>
+        </div>
+        <p style="font-size: var(--text-xs); color: rgba(255,255,255,0.4); margin-top: var(--space-6);">No commitment required. Average consultation duration: 30 minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER — Enterprise
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <!-- Mini CTA -->
+      <div class="footer-cta">
+        <div class="footer-cta-content">
+          <h3>Ready to optimize your revenue cycle?</h3>
+          <p>Join 200+ healthcare providers who trust Pegasus KML RCM.</p>
+        </div>
+        <a href="contact.html" class="btn btn-secondary">Schedule a Free Assessment</a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-logo">
+            <img src="assets/images/pegLogo.png" alt="Pegasus KML RCM" class="navbar-logo-img">
+            <div class="navbar-logo-text">
+              <span style="color: var(--color-white);">Pegasus KML</span>
+              <span>Revenue Cycle Management</span>
+            </div>
+          </a>
+          <p>Enterprise-grade revenue cycle management solutions for healthcare providers. Maximizing revenue, minimizing denials, and delivering measurable results since 2010.</p>
+          <div class="footer-certifications">
+            <div class="footer-cert">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              HIPAA Compliant
+            </div>
+            <div class="footer-cert">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 11-6.5-8.7"/></svg>
+              SOC 2 Type II
+            </div>
+            <div class="footer-cert">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              AAPC Certified
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <nav class="footer-links" aria-label="Services">
+            <a href="medical-billing.html">Medical Billing</a>
+            <a href="medical-coding.html">Medical Coding</a>
+            <a href="medical-audit.html">Medical Audit</a>
+            <a href="revenue-cycle-management.html">Revenue Cycle Management</a>
+            <a href="credentialing.html">Provider Credentialing</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Specialties</h4>
+          <nav class="footer-links" aria-label="Specialties">
+            <a href="specialties.html">Cardiology</a>
+            <a href="specialties.html">Orthopedics</a>
+            <a href="specialties.html">Radiology</a>
+            <a href="specialties.html">Primary Care</a>
+            <a href="specialties.html">View All 30+</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <nav class="footer-links" aria-label="Quick links">
+            <a href="index.html">Home</a>
+            <a href="#why-pegasus">Why Pegasus</a>
+            <a href="#services">Our Services</a>
+            <a href="#about">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <address style="font-style: normal;">
+            <div class="footer-links">
+              <a href="mailto:info@pegasuskmlrcm.com">info@pegasuskmlrcm.com</a>
+              <a href="tel:+15551234567">+1 5126783332</a>
+              <span style="font-size: var(--text-sm); color: rgba(255,255,255,0.6);">
+                5900 Balcones Drive # 25991, 
+                Austin, TX, 78371, USA
+              </span>
+              <a href="contact.html" class="btn btn-outline-light btn-sm" style="margin-top: var(--space-2);">Book a Consultation</a>
+            </div>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Pegasus KML RCM LLC. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
